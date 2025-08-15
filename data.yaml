@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['wbc']
+
+roboflow:
+  workspace: geezs
+  project: wbc-juc8c
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/geezs/wbc-juc8c/dataset/3

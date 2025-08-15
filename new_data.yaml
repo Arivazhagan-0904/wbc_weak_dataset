@@ -1,0 +1,6 @@
+path: C:/Users/TUF/Downloads/wbc_weak_dataset
+train: C:\Users\TUF\Downloads\wbc_weak_dataset\train
+val: valid
+
+nc: 1
+names: ['cell']
